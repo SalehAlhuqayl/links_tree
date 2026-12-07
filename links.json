@@ -38,7 +38,7 @@
       "description": "",
       "url": "https://blog.alhuqayl.com/",
       "icon": "blog",
-      "active": true,
+      "active": false,
       "analytics": true
     },
 
@@ -47,13 +47,13 @@
       "description": "",
       "url": "https://github.com/salehalhuqayl",
       "icon": "github",
-      "active": true,
+      "active": false,
       "analytics": true
     },
     {
       "title": "Email Me",
       "description": "Get in touch for opportunities or collaboration",
-      "url": "mailto:Saleh@alhuqayl.com",
+      "url": "mailto:Salehalhuqayl@gmail.com",
       "icon": "email",
       "active": true,
       "analytics": true
